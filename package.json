@@ -1,12 +1,17 @@
 {
-  "name": "dcd-landing",
+  "name": "mong-ddang",
   "version": "1.0.0",
   "description": "몽땅마케팅 랜딩페이지 + AI 자동 칼럼 시스템",
   "private": true,
   "scripts": {
+    "start": "npx serve . -l ${PORT:-3000}",
     "generate-column": "node scripts/generate-column.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.30.1"
+    "@anthropic-ai/sdk": "^0.30.1",
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
